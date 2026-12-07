@@ -1,24 +1,24 @@
 # Weekly Clinical Trials KPI Report
 
-**Week of 16 Nov 2026 - 22 Nov 2026** · source: ClinicalTrials.gov API v2 · run date 2026-11-24 · generated 2026-11-24 18:38 UTC
+**Week of 30 Nov 2026 - 06 Dec 2026** · source: ClinicalTrials.gov API v2 · run date 2026-12-07 · generated 2026-12-07 13:54 UTC
 
 ## Headline KPIs
 
 | KPI | This week | vs last week | 4-wk avg |
 |---|---:|---:|---:|
-| New trials registered | **1,122** | ▲ +94 (+9.1%) vs last week | 1,124 |
-| Trials with a registry update | **5,300** | – no prior week | 5,300 |
-| Confirmed status changes | **0** | ▬ +0 vs last week | 0 |
-| Updated trials now terminated / withdrawn / suspended | **154** | – no prior week | 154 |
-| Industry-sponsored share of new trials | **15.3%** | ▲ +0.1 pts vs last week | 15.5% |
-| Median planned enrollment (new trials) | **80** | ▼ -10 (-11.1%) vs last week | 83.5 |
-| New trial sites | **1,617** | ▼ -471 (-22.6%) vs last week | 2,038 |
+| New trials registered | **1,060** | – no prior week | 1,070 |
+| Trials with a registry update | **5,914** | – no prior week | 5,607 |
+| Confirmed status changes | **272** | – no prior week | 90.7 |
+| Updated trials now terminated / withdrawn / suspended | **168** | – no prior week | 161 |
+| Industry-sponsored share of new trials | **13.5%** | – no prior week | 14.7% |
+| Median planned enrollment (new trials) | **74** | – no prior week | 81.3 |
+| New trial sites | **1,517** | – no prior week | 1,741 |
 
 ## 3 things that changed this week
 
-1. New trial registrations rose 9% week over week (1,028 → 1,122), in line with the 4-week average of 1,124.
-2. New Phase 1/2 registrations rose 69% week over week (16 → 27), above the 4-week average of 20.8 (overall: +9%).
-3. New trials in Stroke fell 33% week over week (15 → 10), below the 4-week average of 13 (overall: +9%).
+1. Phase 2 led phased registrations with 65 new trials (30% of phase 1-4 trials).
+2. China added the most new trial sites (256).
+3. The most common reason for stopping a trial was 'business / funding decision' (46 of 168 stopped trials).
 
 ## Charts
 
@@ -32,90 +32,100 @@
 
 | Phase | New trials | WoW | 4-wk avg | Median planned enrollment |
 |---|---:|---:|---:|---:|
-| Early Phase 1 | 6 | ▼ -1 | 8.5 | 40 |
-| Phase 1 | 67 | ▲ +13 | 64 | 36 |
-| Phase 1/2 | 27 | ▲ +11 | 20.8 | 72 |
-| Phase 2 | 75 | ▲ +5 | 79.5 | 54.5 |
-| Phase 2/3 | 8 | ▼ -4 | 9.2 | 180 |
-| Phase 3 | 36 | ▼ -3 | 41.8 | 394 |
-| Phase 4 | 33 | ▼ -4 | 40 | 130 |
-| Not applicable | 613 | ▲ +48 | 606 | 68 |
-| Observational / other | 257 | ▲ +29 | 254 | 150 |
+| Early Phase 1 | 9 | –  | 7.3 | 50 |
+| Phase 1 | 55 | –  | 58.7 | 33 |
+| Phase 1/2 | 20 | –  | 21 | 56.5 |
+| Phase 2 | 65 | –  | 70 | 56.5 |
+| Phase 2/3 | 6 | –  | 8.7 | 80 |
+| Phase 3 | 29 | –  | 34.7 | 200 |
+| Phase 4 | 31 | –  | 33.7 | 60 |
+| Not applicable | 581 | –  | 586 | 60 |
+| Observational / other | 264 | –  | 250 | 200 |
 
 ## By sponsor class
 
 | Sponsor class | New trials | WoW | 4-wk avg |
 |---|---:|---:|---:|
-| OTHER | 882 | ▲ +63 | 892 |
-| INDUSTRY | 172 | ▲ +16 | 174 |
-| OTHER_GOV | 54 | ▲ +15 | 43.5 |
-| NETWORK | 5 | ▲ +2 | 5.5 |
-| NIH | 4 | ▲ +2 | 2.8 |
-| UNKNOWN | 3 | ▼ -2 | 3.5 |
-| FED | 2 | ▼ -2 | 3 |
+| OTHER | 859 | –  | 853 |
+| INDUSTRY | 143 | –  | 157 |
+| OTHER_GOV | 41 | –  | 44.7 |
+| NETWORK | 9 | –  | 5.7 |
+| UNKNOWN | 4 | –  | 4 |
+| FED | 3 | –  | 3 |
+| NIH | 1 | –  | 2.3 |
 
 ## Top 10 conditions (new trials)
 
 | Condition | New trials | WoW |
 |---|---:|---:|
-| Anxiety | 18 | ▲ +2 |
-| Obesity | 17 | –  |
-| Postoperative Pain | 15 | ▲ +3 |
-| Breast Cancer | 11 | ▲ +4 |
-| Stroke | 10 | ▼ -5 |
-| Prostate Cancer | 9 | –  |
-| Healthy Volunteers | 7 | –  |
-| Heart Failure | 7 | –  |
-| Overweight | 7 | –  |
-| Sepsis | 7 | –  |
+| Anxiety | 15 | –  |
+| Postoperative Pain | 13 | –  |
+| Stroke | 12 | –  |
+| Breast Cancer | 11 | –  |
+| Healthy | 10 | –  |
+| Obesity | 9 | –  |
+| Heart Failure | 8 | –  |
+| Nursing Education | 8 | –  |
+| Coronary Artery Disease | 7 | –  |
+| Atrial Fibrillation (AF) | 6 | –  |
 
 ## Status changes and stopped trials
 
-_No confirmed (SCD2) status transitions were detected this week._
+| From | To | Trials |
+|---|---|---:|
+| NOT_YET_RECRUITING | RECRUITING | 148 |
+| ACTIVE_NOT_RECRUITING | COMPLETED | 37 |
+| RECRUITING | ACTIVE_NOT_RECRUITING | 29 |
+| RECRUITING | COMPLETED | 17 |
+| NOT_YET_RECRUITING | ACTIVE_NOT_RECRUITING | 8 |
+| ACTIVE_NOT_RECRUITING | RECRUITING | 6 |
+| ACTIVE_NOT_RECRUITING | TERMINATED | 4 |
+| NOT_YET_RECRUITING | COMPLETED | 4 |
+| RECRUITING | SUSPENDED | 4 |
+| NOT_YET_RECRUITING | ENROLLING_BY_INVITATION | 3 |
 
 **Why trials stopped** (updated this week, now terminated / withdrawn / suspended)
 
 | Reason category | Trials | WoW | 4-wk avg |
 |---|---:|---:|---:|
-| Business / funding decision | 57 | –  | 57 |
-| Low enrollment / recruitment | 39 | –  | 39 |
-| Other | 25 | –  | 25 |
-| Study team / site / logistics | 17 | –  | 17 |
-| Safety / efficacy | 12 | –  | 12 |
-| COVID-19 | 3 | –  | 3 |
-| Not provided | 1 | –  | 1 |
+| Business / funding decision | 46 | –  | 51.5 |
+| Low enrollment / recruitment | 46 | –  | 42.5 |
+| Other | 30 | –  | 27.5 |
+| Safety / efficacy | 20 | –  | 16 |
+| Study team / site / logistics | 18 | –  | 17.5 |
+| COVID-19 | 6 | –  | 4.5 |
+| Not provided | 2 | –  | 1.5 |
 
 **Notable stopped trials**
 
 | Trial | Status | Sponsor | Reason given |
 |---|---|---|---|
-| [NCT04172766](https://clinicaltrials.gov/study/NCT04172766) Apple Hearing Study | TERMINATED | Apple Inc. | sponsor termination of research funding |
-| [NCT03513549](https://clinicaltrials.gov/study/NCT03513549) Observational Study Evaluating the Safety of ADASUVE® in Agitation... | SUSPENDED | Nova Pneuma Inc. | Low commercial usage of ADASUVE resulting in low patient enrollment. NPI has placed this study... |
-| [NCT05600777](https://clinicaltrials.gov/study/NCT05600777) A 24-Week Study of the Efficacy and Safety of BLU-5937 in Adults... | TERMINATED | Bellus Health Inc. - a GSK company | The study has been terminated due to the decision to cease further development of camlipixant in... |
-| [NCT04428151](https://clinicaltrials.gov/study/NCT04428151) Lenvatinib (E7080/MK-7902) in Combination With Pembrolizumab... | TERMINATED | Merck Sharp & Dohme LLC | Business Reasons |
-| [NCT06775379](https://clinicaltrials.gov/study/NCT06775379) A Randomized Study of Azetukalner Versus Placebo in Major... | TERMINATED | Xenon Pharmaceuticals Inc. | See Xenon's September 17, 2026 press release providing an update on its psychiatry clinical... |
-| [NCT02227251](https://clinicaltrials.gov/study/NCT02227251) Selinexor (KPT-330) in Patients With Relapsed/Refractory Diffuse... | TERMINATED | Karyopharm Therapeutics Inc | Terminated in alignment with FDA agreement to withdraw accelerated approval of DLBCL indication.... |
-| [NCT05348915](https://clinicaltrials.gov/study/NCT05348915) A Study to Evaluate the Long-term Safety of Inclacumab... | TERMINATED | Pfizer | Sponsor decision to terminate study based on results of parent study GBT2104-131. |
-| [NCT05655299](https://clinicaltrials.gov/study/NCT05655299) VTX958 Versus Placebo for the Treatment of Moderate to Severe Psoriasis | TERMINATED | Ventyx Biosciences, Inc | Business Decision |
+| [NCT07517263](https://clinicaltrials.gov/study/NCT07517263) An Open Label Extension (OLE) Study (Following Completion of... | TERMINATED | Novartis Pharmaceuticals | Study terminated by sponsor following the outcome of the Lp(a)HORIZON study (NCT04023552), which... |
+| [NCT04109950](https://clinicaltrials.gov/study/NCT04109950) A Clinical Study to Evaluate the Long-term Safety and Tolerability... | TERMINATED | Otsuka Pharmaceutical Development & Commercialization, Inc. | Study terminated early, main goals achieved |
+| [NCT04191135](https://clinicaltrials.gov/study/NCT04191135) Study of Olaparib Plus Pembrolizumab Versus Chemotherapy Plus... | TERMINATED | Merck Sharp & Dohme LLC | Business Reasons |
+| [NCT06830798](https://clinicaltrials.gov/study/NCT06830798) Double-blind, Randomized, Placebo-controlled, Multicenter Study to... | TERMINATED | Alexion Pharmaceuticals, Inc. | Alexion discontinued ALXN1210-DGF-321 following an IDMC recommendation after a planned interim... |
+| [NCT06450886](https://clinicaltrials.gov/study/NCT06450886) Long-term Extension Study of Ulviprubart (ABC008) in Subjects With... | TERMINATED | Abcuro, Inc. | Sponsor decision, unrelated to safety |
+| [NCT05378763](https://clinicaltrials.gov/study/NCT05378763) A Study of Poziotinib in Previously Treated Participants With... | SUSPENDED | Spectrum Pharmaceuticals, Inc | The study has not enrolled any patients. The study design is under discussion and will likely be... |
+| [NCT06643481](https://clinicaltrials.gov/study/NCT06643481) A Clinical Trial to Learn About the Effects of VHB937 in People... | TERMINATED | Novartis Pharmaceuticals | The study did not meet its primary objective |
+| [NCT05155332](https://clinicaltrials.gov/study/NCT05155332) A Study to Test Different Doses of BI 1831169 Alone and in... | SUSPENDED | Boehringer Ingelheim | Sponsor decision - temporary enrolment hold as a precautionary measure following a safety event. |
 
 ## Top countries by new trial sites
 
 | Country | New sites | WoW |
 |---|---:|---:|
-| China | 293 | ▲ +36 |
-| United States | 257 | ▼ -232 |
-| France | 169 | ▲ +68 |
-| Turkey (Türkiye) | 148 | ▲ +34 |
-| Italy | 93 | ▲ +16 |
-| Egypt | 76 | ▬ +0 |
-| Spain | 65 | ▼ -50 |
-| Brazil | 46 | –  |
-| Canada | 43 | –  |
-| South Korea | 40 | ▼ -12 |
+| China | 256 | –  |
+| United States | 216 | –  |
+| Turkey (Türkiye) | 135 | –  |
+| Italy | 74 | –  |
+| Spain | 74 | –  |
+| France | 69 | –  |
+| Egypt | 60 | –  |
+| Germany | 51 | –  |
+| South Korea | 41 | –  |
+| Pakistan | 37 | –  |
 
 ## Notes
 
-- Confirmed status changes come from the SCD2 history: a change is only counted once a study has been seen before with a different status. The count grows as the warehouse accumulates weekly snapshots.
 - Planned enrollment uses trials whose enrollment type is ESTIMATED. Month-only registry dates are normalised to the 1st of the month.
 
-_Automated KPI Reporting Pipeline v1.0.0 · 9 week(s) of history · full dataset: [kpi_history.csv](kpi_history.csv)_
+_Automated KPI Reporting Pipeline v1.0.0 · 10 week(s) of history · full dataset: [kpi_history.csv](kpi_history.csv)_

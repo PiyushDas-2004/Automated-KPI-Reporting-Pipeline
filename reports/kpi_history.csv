@@ -658,3 +658,97 @@ week_start,week_end,kpi_name,dimension,dimension_value,value,prev_week_value,wow
 2026-11-16,2026-11-22,updated_trials,current_status,WITHDRAWN,31.0,,,,31.0,1,2026-11-24,False,1.0.0
 2026-11-16,2026-11-22,updated_trials,current_status,WITHHELD,14.0,,,,14.0,1,2026-11-24,False,1.0.0
 2026-11-16,2026-11-22,updated_trials,total,All,5300.0,,,,5300.0,1,2026-11-24,False,1.0.0
+2026-11-30,2026-12-06,countries_with_new_sites,total,All,75.0,,,,72.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,industry_share_new_trials_pct,total,All,13.5,,,,14.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,median_planned_enrollment,phase,Early Phase 1,50.0,,,,36.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,median_planned_enrollment,phase,Not applicable,60.0,,,,67.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,median_planned_enrollment,phase,Observational / other,200.0,,,,183.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,median_planned_enrollment,phase,Phase 1,33.0,,,,37.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,median_planned_enrollment,phase,Phase 1/2,56.5,,,,65.5,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,median_planned_enrollment,phase,Phase 2,56.5,,,,65.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,median_planned_enrollment,phase,Phase 2/3,80.0,,,,146.17,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,median_planned_enrollment,phase,Phase 3,200.0,,,,302.17,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,median_planned_enrollment,phase,Phase 4,60.0,,,,95.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,median_planned_enrollment,total,All,74.0,,,,81.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trial_sites,country_top10,China,256.0,,,,268.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trial_sites,country_top10,Egypt,60.0,,,,70.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trial_sites,country_top10,France,69.0,,,,113.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trial_sites,country_top10,Germany,51.0,,,,55.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trial_sites,country_top10,Italy,74.0,,,,81.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trial_sites,country_top10,Pakistan,37.0,,,,37.0,1,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trial_sites,country_top10,South Korea,41.0,,,,44.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trial_sites,country_top10,Spain,74.0,,,,84.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trial_sites,country_top10,Turkey (Türkiye),135.0,,,,132.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trial_sites,country_top10,United States,216.0,,,,320.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trial_sites,total,All,1517.0,,,,1740.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,condition_top10,Anxiety,15.0,,,,16.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,condition_top10,Atrial Fibrillation (AF),6.0,,,,6.0,1,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,condition_top10,Breast Cancer,11.0,,,,9.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,condition_top10,Coronary Artery Disease,7.0,,,,7.0,1,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,condition_top10,Healthy,10.0,,,,10.0,1,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,condition_top10,Heart Failure,8.0,,,,7.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,condition_top10,Nursing Education,8.0,,,,8.0,1,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,condition_top10,Obesity,9.0,,,,13.0,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,condition_top10,Postoperative Pain,13.0,,,,13.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,condition_top10,Stroke,12.0,,,,12.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,phase,Early Phase 1,9.0,,,,7.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,phase,Not applicable,581.0,,,,586.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,phase,Observational / other,264.0,,,,249.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,phase,Phase 1,55.0,,,,58.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,phase,Phase 1/2,20.0,,,,21.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,phase,Phase 2,65.0,,,,70.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,phase,Phase 2/3,6.0,,,,8.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,phase,Phase 3,29.0,,,,34.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,phase,Phase 4,31.0,,,,33.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,sponsor_class,AMBIG,0.0,,,,0.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,sponsor_class,FED,3.0,,,,3.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,sponsor_class,INDIV,0.0,,,,0.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,sponsor_class,INDUSTRY,143.0,,,,157.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,sponsor_class,NETWORK,9.0,,,,5.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,sponsor_class,NIH,1.0,,,,2.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,sponsor_class,OTHER,859.0,,,,853.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,sponsor_class,OTHER_GOV,41.0,,,,44.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,sponsor_class,UNKNOWN,4.0,,,,4.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,study_type,EXPANDED_ACCESS,2.0,,,,1.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,study_type,INTERVENTIONAL,796.0,,,,820.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,study_type,OBSERVATIONAL,258.0,,,,244.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,study_type,UNKNOWN,4.0,,,,4.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,new_trials,total,All,1060.0,,,,1070.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,ACTIVE_NOT_RECRUITING,38.0,,,,12.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,APPROVED_FOR_MARKETING,0.0,,,,0.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,AVAILABLE,0.0,,,,0.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,COMPLETED,59.0,,,,19.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,ENROLLING_BY_INVITATION,3.0,,,,1.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,NOT_YET_RECRUITING,3.0,,,,1.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,NO_LONGER_AVAILABLE,0.0,,,,0.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,RECRUITING,159.0,,,,53.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,SUSPENDED,5.0,,,,1.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,TEMPORARILY_NOT_AVAILABLE,0.0,,,,0.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,TERMINATED,4.0,,,,1.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,UNKNOWN,0.0,,,,0.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,WITHDRAWN,1.0,,,,0.33,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,to_status,WITHHELD,0.0,,,,0.0,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,status_changes,total,All,272.0,,,,90.67,3,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,stopped_trials,stop_reason,Business / funding decision,46.0,,,,51.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,stopped_trials,stop_reason,COVID-19,6.0,,,,4.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,stopped_trials,stop_reason,Low enrollment / recruitment,46.0,,,,42.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,stopped_trials,stop_reason,Not provided,2.0,,,,1.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,stopped_trials,stop_reason,Other,30.0,,,,27.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,stopped_trials,stop_reason,Safety / efficacy,20.0,,,,16.0,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,stopped_trials,stop_reason,Study team / site / logistics,18.0,,,,17.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,stopped_trials,total,All,168.0,,,,161.0,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,ACTIVE_NOT_RECRUITING,746.0,,,,779.0,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,APPROVED_FOR_MARKETING,1.0,,,,0.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,AVAILABLE,10.0,,,,6.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,COMPLETED,1321.0,,,,1240.0,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,ENROLLING_BY_INVITATION,114.0,,,,126.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,NOT_YET_RECRUITING,1025.0,,,,986.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,NO_LONGER_AVAILABLE,1.0,,,,1.0,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,RECRUITING,2514.0,,,,2292.0,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,SUSPENDED,39.0,,,,34.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,TEMPORARILY_NOT_AVAILABLE,0.0,,,,0.0,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,TERMINATED,106.0,,,,99.5,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,UNKNOWN,0.0,,,,0.0,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,WITHDRAWN,23.0,,,,27.0,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,current_status,WITHHELD,14.0,,,,14.0,2,2026-12-07,False,1.0.0
+2026-11-30,2026-12-06,updated_trials,total,All,5914.0,,,,5607.0,2,2026-12-07,False,1.0.0
